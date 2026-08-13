@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python packages
+.python_packages/
+
+# Environment / secrets
+.env
+.secrets
+local.settings.json
+
+# Azure Functions local files
+.azurefunctions/
+
+# Azurite local storage
+# Azurite
+AzuriteConfig
+__azurite_db_*.json
+__blobstorage__/
+
+
+# VS Code
+.vscode/
+
+# Build / test output
+dist/
+TestResults/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+.git
+.gitignore
+.vscode
+.venv
+venv
+env
+__pycache__
+*.pyc
+local.settings.json
+
+# Azurite
+blobstorage/
+queuestorage/
+tablestorage/
+azurite_db_*.json
+
